@@ -20,3 +20,10 @@ __pycache__/
 # local agent context files
 AGENTS.md
 GEMINI.md
+
+# Run logs and generated artifacts (publish via Releases)
+/logs/
+analysis/models/*.pkl
+analysis/models/*.joblib
+analysis/data/*.parquet
+analysis/reports/report.pdf
