@@ -6,6 +6,8 @@ Author: Kaleb Coleman
 Maintainer: Kaleb Coleman <kaleb.a.coleman@gmail.com>
 Description: Reproducible sports data pipeline with standardized spatial event tables (currently NBA only).
 License: MIT + file LICENSE
+URL: https://github.com/kalebcoleman/spatialSportsR
+BugReports: https://github.com/kalebcoleman/spatialSportsR/issues
 Depends:
     R (>= 4.1.0)
 Encoding: UTF-8

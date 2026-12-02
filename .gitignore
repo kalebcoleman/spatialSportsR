@@ -27,3 +27,6 @@ analysis/models/*.pkl
 analysis/models/*.joblib
 analysis/data/*.parquet
 analysis/reports/report.pdf
+
+# testthat failure reproductions (auto-generated)
+tests/testthat/_problems/

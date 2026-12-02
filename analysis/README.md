@@ -8,7 +8,8 @@ Python scripts for NBA shot prediction and advanced analytics.
 analysis/
 ├── data/           # Parsed data and CSV outputs
 ├── figures/        # Generated plots, heatmaps, and PDPs
-├── models/         # Trained models (.joblib, .pkl)
+├── models/         # Trained models (.joblib, .pkl; generated locally, gitignored)
+├── docs/           # Methodology notes (archetype_methodology.md)
 ├── reports/        # Rmarkdown reports
 ├── utils/          # Helper modules
 │   └── court_utils.py
@@ -34,6 +35,9 @@ python analysis/value_analysis.py            # POE per $1M + FG residual vs sala
 ```
 
 Notes:
+- `expected_points_analysis.py`, `gam_analysis.py`, `advanced_analytics.py` and `shot_density.py` read the SQLite database at `data/parsed/nba.sqlite` (built by the R pipeline; not committed). Set `SPATIALSPORTSR_DB_PATH` to use another location.
+- `player_performance_analysis.py` reads `analysis/data/shots_with_xp_<season>.parquet`, which `expected_points_analysis.py` writes (gitignored), so run that first.
+- `gam_analysis.py` needs `pygam` (`pip install pygam`), which is not in `requirements.txt`.
 - `value_analysis.py` expects `analysis/data/player_salaries_2024-25.csv` from `salary_collector.py`.
 
 ## Models
